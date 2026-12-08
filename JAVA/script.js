@@ -298,6 +298,7 @@ elitefitness: {
 },
 
 
+
 nextlevel: {
     title: "Next Level Gaming",
     description: "A modern digital platform concept designed for an esports and gaming arena.",
@@ -311,10 +312,24 @@ nextlevel: {
     technology: "HTML | CSS | JavaScript",
     link: "https://owethu-khumalo.github.io/Work-Intergrated-Learning/",
     button: "Visit Website →"
+},
+
+bullmastiff: {
+    title: "Bullmastiff Concierge",
+    description: "A professional business concierge website developed for Bullmastiff Holdings, providing an elegant digital platform to showcase its services and connect with clients.",
+    features: [
+        "Professional concierge website",
+        "Business services presentation",
+        "Responsive website design",
+        "Modern user interface",
+        "WhatsApp enquiry integration",
+        "Interactive navigation"
+    ],
+    technology: "HTML | CSS | JavaScript",
+    link: "https://owethu-khumalo.github.io/Bullmastiff-Concierge/",
+    button: "Visit Website →"
 }
 
-
-    };
 
 
     // OPEN PROJECT POPUP
